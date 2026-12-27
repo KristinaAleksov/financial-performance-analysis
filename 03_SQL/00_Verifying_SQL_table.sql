@@ -1,0 +1,18 @@
+USE FinancialPerformanceDB;
+GO
+
+SELECT TOP 10 *
+FROM dbo.FinancialData;
+
+
+SELECT COUNT(*) AS TotalRecords
+FROM dbo.FinancialData;
+
+
+SELECT
+    COLUMN_NAME,
+    DATA_TYPE,
+    NUMERIC_PRECISION,
+    NUMERIC_SCALE
+FROM INFORMATION_SCHEMA.COLUMNS
+WHERE TABLE_NAME = 'FinancialData';
